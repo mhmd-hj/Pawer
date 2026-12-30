@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Care Planner | Pawer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mobileStyles.css" media="screen and (max-width: 950px)">
+</head>
+<body>
+    <header>
+        <h1>Pawer <span>Pet Care Planner</span></h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="current" aria-current="page">Home</a></li>
+                <li><a href="profile.html">Pet Profile</a></li>
+                <li><a href="today.html">Checklist</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <img src="photos/cat.jpg" alt="Hope sleeping with her head on a rock">
+            <div>
+                <h2>Hope's Dashboard</h2>
+                <p id="date">Sunday, December 27, 2026</p>
+                <table>
+                    <tr>
+                        <th>Today's progress</th>
+                        <td>1 of 4 tasks completed, 3 remaining</td>
+                    </tr>
+                    <tr>
+                        <th>Last completed</th>
+                        <!-- time will be sorted out later -->
+                        <td>Breakfast at 10:30&nbsp;AM</td> 
+                    </tr>
+                    <tr>
+                        <th>Up next</th>
+                        <td>Refill Hope's water bowl at 11:00&nbsp;AM</td>
+                    </tr>
+                </table>
+                <a class="button" href="today.html">View today's checklist</a>
+            </div>
+        </section>
+
+        <section class="reminders">
+            <h2>Upcoming Reminders</h2>
+            <p><b>December 28</b> &mdash; Vet visit for Hope's fourth vaccine shot</p>
+        </section>
+
+        <section>
+            <h2>Cat Care Resources</h2>
+            <div class="gallery">
+                <a href="https://www.reddit.com/r/NoStupidQuestions/comments/csbi3o/how_do_i_take_care_of_a_cat/">
+                    <img src="photos/care.jpg" alt="">
+                    <span>Everyday care for your cat</span>
+                </a>
+                <a href="https://www.reddit.com/r/CatAdvice/comments/1hfv7if/how_am_i_supposed_to_feed_my_cats/">
+                    <img src="photos/feeding.jpg" alt="">
+                    <span>How much and how often to feed your cat</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h4><a href="about.html">About &amp; Contact</a></h4>
+    </footer>
+</body>
+</html>

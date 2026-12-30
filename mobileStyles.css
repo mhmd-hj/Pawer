@@ -1,0 +1,277 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    color: #303833;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+header, footer {
+    background-color: #4A5D46;
+    color: white;
+    text-align: center;
+}
+
+header {
+    display: block;
+    padding: 12px 0;
+}
+
+h1, h2, caption {
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+h1 {
+    font-size: 26px;
+}
+
+h1 span {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: normal;
+    border-left: 1px solid #a4bbb2;
+    margin-left: 5px;
+    padding-left: 10px;
+}
+
+h2, caption {
+    color: #4A5D46;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: left;
+    border-bottom: 2px solid #d3dfd6;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+a {
+    color: #884323;
+}
+
+a:hover {
+    color: #4A5D46;
+}
+
+nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #4A5D46;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    width: 20%;
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 54px;
+    padding: 0;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover {
+    background-color: #62785C;
+    color: white;
+}
+
+nav a.current {
+    height: 50px;
+    background-color: #f3efe7;
+    color: #4A5D46;
+    border-bottom: 4px solid #ad5a32;
+    padding-bottom: 0;
+}
+
+main {
+    flex: 1;
+    width: 92%;
+    margin: 20px auto;
+}
+
+footer {
+    padding: 12px 0;
+    margin-bottom: 54px;
+    border-bottom: 1px solid #a4bbb2;
+}
+
+footer h4 {
+    margin: 0;
+}
+
+footer a {
+    color: white;
+    padding: 5px;
+}
+
+footer a:hover {
+    color: #ffdaaa;
+}
+
+.dashboard, .gallery {
+    display: block;
+}
+
+.dashboard {
+    margin-bottom: 20px;
+}
+
+.dashboard img {
+    display: block;
+    width: 100%;
+    min-height: 0;
+    max-height: none;
+    margin-bottom: 15px;
+}
+
+.dashboard h2 {
+    font-size: 26px;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+#date {
+    color: #52645c;
+    margin: 0 0 10px;
+}
+
+.dashboard table {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.dashboard th {
+    color: #4A5D46;
+    width: 35%;
+    padding-right: 10px;
+}
+
+.reminders {
+    margin-bottom: 20px;
+    background-color: #eff4ef;
+    padding: 15px;
+}
+
+.reminders h2, .reminders p {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.reminders h2 {
+    margin-right: 0;
+    margin-bottom: 5px;
+}
+
+.gallery a {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.gallery img {
+    width: 30%;
+    max-width: 150px;
+    height: 90px;
+}
+
+figure img {
+    width: 100%;
+    display: block;
+}
+
+figure {
+    float: none;
+    width: 100%;
+    margin: 0 0 20px;
+    text-align: center;
+    font-style: italic;
+}
+
+figcaption {
+    padding: 5px;
+    background-color: #dfe9df;
+}
+
+table {
+    width: 100%;
+}
+
+th, td {
+    padding: 10px 0;
+    border-bottom: 1px solid #d3dfd6;
+    text-align: left;
+}
+
+.records th, .records td {
+    padding: 8px 3px;
+    font-size: 14px;
+}
+
+.records th {
+    background-color: #4A5D46;
+    color: white;
+}
+
+.alternate {
+    background-color: #eff4ef;
+}
+
+form {
+    width: 100%;
+    max-width: none;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    padding: 9px;
+    border: 1px solid #76877b;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 4px 0 15px;
+}
+
+textarea {
+    height: 110px;
+}
+
+.button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    background-color: #884323;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+}
+
+.button:hover {
+    background-color: #4A5D46;
+    color: white;
+}

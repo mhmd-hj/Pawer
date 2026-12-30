@@ -1,0 +1,267 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #303833;
+    font-family:Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+header, footer {
+    background-color: #4A5D46;
+    color: white;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+h1, h2, caption {
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+h1 span {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    border-left: 1px solid #a4bbb2;
+    margin-left: 10px;
+    padding-left: 15px;
+    vertical-align: middle;
+}
+
+h2, caption {
+    color: #4A5D46;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left;
+    border-bottom: 2px solid #d3dfd6;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #884323;
+}
+
+a:hover {
+    color: #4A5D46;
+}
+
+a:focus, input:focus, textarea:focus {
+    outline: 3px solid #dc8c35;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 24px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+}
+
+nav a:hover, nav a:focus {
+    background-color: #62785C;
+    color: white;
+}
+
+nav a.current {
+    background-color: #f3efe7;
+    color: #4A5D46;
+    border-bottom: 4px solid #ad5a32;
+    padding-bottom: 20px;
+}
+
+main {
+    flex: 1;
+    width: 90%;
+    margin: 30px auto;
+}
+
+footer {
+    padding: 15px 0;
+}
+
+footer h4 {
+    margin: 0;
+}
+
+footer a {
+    color: white;
+    padding: 10px;
+}
+
+footer a:hover {
+    color: #ffdaaa;
+}
+
+.dashboard, .gallery {
+    display: flex;
+    gap: 30px;
+}
+
+.dashboard {
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard img {
+    width: 48%;
+    min-height: 320px;
+    max-height: 520px;
+    object-fit: cover;
+}
+
+.dashboard div, .gallery a {
+    flex: 1;
+}
+
+.dashboard h2 {
+    font-size: 32px;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+#date {
+    color: #52645c;
+    margin: 0 0 10px;
+}
+
+.dashboard table {
+    margin-bottom: 20px;
+}
+
+.dashboard th {
+    color: #4A5D46;
+    width: 34%;
+    padding-right: 10px;
+}
+
+.reminders {
+    margin-bottom: 30px;
+    background-color: #eff4ef;
+    padding: 15px 20px;
+}
+
+.reminders h2, .reminders p {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.reminders h2 {
+    margin-right: 25px;
+}
+
+.gallery a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+}
+
+.gallery img {
+    width: 30%;
+    max-width: 200px;
+    height: 105px;
+    object-fit: cover;
+    object-position: center 60%;
+}
+
+figure img {
+    width: 100%;
+    display: block;
+}
+
+figure {
+    float: right;
+    width: 45%;
+    margin: 0 0 15px 30px;
+    text-align: center;
+    font-style: italic;
+}
+
+figcaption {
+    padding: 5px;
+    background-color: #dfe9df;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    padding: 12px 0;
+    border-bottom: 1px solid #d3dfd6;
+    text-align: left;
+}
+
+.records th, .records td {
+    padding: 12px;
+}
+
+.records th {
+    background-color: #4A5D46;
+    color: white;
+}
+
+.alternate {
+    background-color: #eff4ef;
+}
+
+form {
+    max-width: 500px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    padding: 9px;
+    border: 1px solid #76877b;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 4px 0 15px;
+}
+
+textarea {
+    height: 110px;
+}
+
+.button {
+    display: inline-block;
+    width: auto;
+    padding: 10px 20px;
+    background-color: #884323;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #4A5D46;
+    color: white;
+}
